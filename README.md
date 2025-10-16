@@ -1,6 +1,6 @@
 # DotContext
 
-Inject environment variables and share them between processes. Heavily inspired by [swift-dotenv](https://github.com/thebarndog/swift-dotenv).
+Inject environment variables and share them between processes. Heavily inspired by [swift-dotenv](https://github.com/thebarndog/swift-dotenv). A small part of the larger iOS deploy infrastructure at Plata.
 
 ## Usage
 
